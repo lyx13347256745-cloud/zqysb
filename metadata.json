@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: Remix: Remix: 不规则1",
+  "description": "An interactive sound-driven visual experience with evolving geometric patterns, featuring a fully transparent background for seamless integration.",
+  "requestFramePermissions": [
+    "microphone",
+    "serial"
+  ]
+}
